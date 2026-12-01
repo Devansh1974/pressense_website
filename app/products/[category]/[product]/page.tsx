@@ -69,7 +69,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
     "@context": "https://schema.org",
     "@type": "Product",
     name: product.name,
-    image: product.images.map((img) => `https://pressense.com${img}`),
+    image: product.images.map((img) => `https://presssense.in${img}`),
     description: product.shortDescription,
     sku: product.modelCode || product.slug,
     brand: {

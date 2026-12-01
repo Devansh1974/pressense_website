@@ -28,7 +28,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://pressense.com"),
+  metadataBase: new URL("https://presssense.in"),
   title: {
     default: "Press Sense | Printing • Packaging • Industrial Solutions",
     template: "%s | Press Sense",
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
     title: "Press Sense | Printing • Packaging • Industrial Solutions",
     description:
       "Reliable consumables, quality machinery, and practical solutions tailored to production requirements and budgets across India.",
-    url: "https://pressense.com",
+    url: "https://presssense.in",
     siteName: "Press Sense",
     locale: "en_IN",
     type: "website",
@@ -115,10 +115,10 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://pressense.com/#organization",
+      "@id": "https://presssense.in/#organization",
       name: "Press Sense",
-      url: "https://pressense.com",
-      logo: "https://pressense.com/images/logo/pressense-logo-light.png",
+      url: "https://presssense.in",
+      logo: "https://presssense.in/images/logo/pressense-logo-light.png",
       description:
         "Press Sense provides printing and packaging solutions to printers, publishers, converters and packaging companies across India.",
       contactPoint: [
@@ -147,11 +147,11 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://pressense.com/#website",
-      url: "https://pressense.com",
+      "@id": "https://presssense.in/#website",
+      url: "https://presssense.in",
       name: "Press Sense",
       publisher: {
-        "@id": "https://pressense.com/#organization",
+        "@id": "https://presssense.in/#organization",
       },
     },
   ],

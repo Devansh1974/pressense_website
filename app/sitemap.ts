@@ -3,7 +3,7 @@ import { products } from "@/data/products";
 import { categories } from "@/data/categories";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://pressense.com";
+  const baseUrl = "https://presssense.in";
 
   // Static routes
   const staticRoutes = [

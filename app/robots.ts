@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://pressense.com/sitemap.xml",
+    sitemap: "https://presssense.in/sitemap.xml",
   };
 }
